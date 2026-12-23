@@ -2,7 +2,7 @@
 
 Installers for Ordery, the till for Windows 10 and 11 touchscreens: https://ordery.co.nz
 
-Download the latest free trial from [Releases](../../releases/latest). It takes orders free for 30 days.
+**Ordery is in private beta**: for our testers, not for trading yet. Download the latest beta from [Releases](../../releases/latest). It takes orders free for 30 days, and card payments go to Shift4's test terminals only, so no real money is taken.
 
 By installing Ordery you agree to its [terms of use](https://ordery.co.nz/terms.txt).
 
@@ -33,7 +33,7 @@ The same guide is in Ordery itself: tap **Help** on Home or on the sign-in scree
 
 **You need:** a PC or all-in-one touchscreen with Windows 10 or 11 (64-bit) and an internet connection. A receipt printer installed in Windows and a second screen for customers are optional. Card payments need a Shift4 (Smartpay) terminal with SmartConnect.
 
-1. Download the `.msi` from [Releases](../../releases/latest) and open it. If Windows asks you to confirm, choose **More info › Run anyway**.
+1. Download the `.msi` from [Releases](../../releases/latest) and open it. Had an earlier beta on this computer? Uninstall it first in Windows Settings › Apps; your menu and orders stay. If Windows asks you to confirm, choose **More info › Run anyway**.
 2. Open **Ordery** from the Start menu or the desktop.
 3. The first time, setup walks you through it (about three minutes; you can change all of it later in Settings):
    1. Tap **Get started**.
@@ -194,12 +194,13 @@ It isn't needed before taking payments; Ordery never checks the terminal before 
 - **Team** (on Home): **Add team member** with a name, Staff No. (1–9999), role and a PIN of 4–6 digits. Staff take orders and payments; managers can also refund, void, change the menu and settings, and see takings.
 - **Menu:** on the order page, tap **Edit menu**, tap a tab, section or item, change it on the right and **Save**. **Done** when finished. Past orders keep the names and prices they had.
 - **Printer:** **Settings › Printing › Printer › Change**. **Print dockets** turns kitchen dockets on or off.
-- **Customer display:** plug in a second screen before starting Ordery and tap **Show** when asked.
-- **Look:** **Settings › Display** for theme, full screen or window, and drawing speed.
+- **Customer display:** plug in a second screen and tap **Show** when asked. Not asked? Turn it on in **Settings › Display**.
+- **Look:** **Settings › Display** for theme, full screen or window, and performance.
 - **Shop details** (owner only): **Settings › Account** for what prints on receipts.
 
 ## 13. Backups, licence and help
 
-- **Backups:** the till copies everything to the backup folder once a day and keeps 30 copies. Keep that folder off the till (OneDrive or a USB stick): **Settings › Menu & data › Backups › Change folder**.
-- **Licence:** the trial takes orders free for 30 days. For the full version, open **Settings › Account › Licence**, copy the device code and send it to your provider, then paste what they send back and tap **Use this licence**. Installing the full version over the trial keeps your menu and orders. The till needs the internet once every 30 days.
+- **Backups:** the till copies everything to the backup folder once a day. It keeps this week's copies, and Sunday's from each of the last 10 weeks. Keep that folder off the till, on a USB stick: **Settings › Menu & data › Backups › Change folder**.
+- **Clearing practice data:** at the foot of **Settings › Menu & data**, a manager can clear the demo menu, and the owner the team and themes. Practice orders can be cleared until the till has a licence. When the first licence arrives, Home asks the owner what to clear from the trial, for a week. After that orders stay, as the law wants sales kept for 7 years.
+- **Licence:** Ordery takes orders free for 30 days. To keep going, open **Settings › Account › Licence**, copy the device code and send it to your provider, then paste what they send back and tap **Use this licence**. Nothing to install again: your menu and orders stay. The till needs the internet once every 30 days.
 - **Help:** staff, ask your manager first. Managers and owners, contact your provider through https://ordery.co.nz with what you were doing, what the message said, and the device code from **Settings › Account › Licence**.
