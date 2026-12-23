@@ -2,7 +2,7 @@
 
 Installers for Ordery, the till for Windows 10 and 11 touchscreens: https://ordery.co.nz
 
-**Ordery is in private beta**: for our testers, not for trading yet. Download the latest beta from [Releases](../../releases/latest). It takes orders free for 30 days, and card payments go to Shift4's test terminals only, so no real money is taken.
+**Ordery is in beta**: free to try, but not for trading yet. Download the latest beta from [Releases](../../releases/latest). It takes orders free for 30 days, and card payments go to Shift4's test terminals only, so no real money is taken.
 
 By installing Ordery you agree to its [terms of use](https://ordery.co.nz/terms.txt).
 
