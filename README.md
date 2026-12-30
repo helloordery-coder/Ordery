@@ -41,7 +41,7 @@ The same guide is in Ordery itself: tap **Help** on Home or on the sign-in scree
    3. **Your receipt**: the shop's name, address and phone, **Registered for GST** with your GST number, and a last line such as a thank-you. The preview shows the receipt as you type.
    4. **Your team**: **Add my PIN** for yourself, and your staff (or add them later).
    5. Tap **Finish setup**, then **Go to Home**.
-4. Home shows **Finish setting up** until a printer is chosen and the team is added. Then [pair the card terminal](#3-pair-the-card-terminal) and add your menu.
+4. Home shows **Finish setting up** until a printer is chosen, the team is added and the demo menu is replaced with yours. For the menu, tap **Replace** beside **Your menu**: import a menu file, start empty, or change the demo. Or email photos of your menu to hello.ordery@gmail.com and we'll make it for you, free. Then [pair the card terminal](#3-pair-the-card-terminal).
 
 ## 2. Sign in and out
 
