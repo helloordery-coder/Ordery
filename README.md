@@ -2,7 +2,7 @@
 
 Installers for Ordery, the till for Windows 10 and 11 touchscreens: https://ordery.co.nz
 
-**Ordery is in beta**: free to try, but not for trading yet. Download the latest beta from [Releases](../../releases/latest). It takes orders free for 30 days, and card payments go to Shift4's test terminals only, so no real money is taken.
+Download **Ordery.msi** from the newest version in [Releases](../../releases). Every feature is free for 30 days on each computer; after that Ordery needs a licence. Card payments go through your Shift4 (formerly Smartpay) terminal, and they are real payments.
 
 By installing Ordery you agree to its [terms of use](https://ordery.co.nz/terms.txt).
 
@@ -33,7 +33,7 @@ The same guide is in Ordery itself: tap **Help** on Home or on the sign-in scree
 
 **You need:** a PC or all-in-one touchscreen with Windows 10 or 11 (64-bit) and an internet connection. A receipt printer installed in Windows and a second screen for customers are optional. Card payments need a Shift4 (Smartpay) terminal with SmartConnect.
 
-1. Download the `.msi` from [Releases](../../releases/latest) and open it. Had an earlier beta on this computer? Uninstall it first in Windows Settings › Apps; your menu and orders stay. If Windows asks you to confirm, choose **More info › Run anyway**.
+1. Download **Ordery.msi** from the newest version in [Releases](../../releases) and open it. Had the beta on this computer? Uninstall it first in Windows Settings › Apps; your menu and orders stay. If Windows asks you to confirm, choose **More info › Run anyway**.
 2. Open **Ordery** from the Start menu or the desktop.
 3. The first time, setup walks you through it (about three minutes; you can change all of it later in Settings):
    1. Tap **Get started**.
@@ -65,9 +65,9 @@ Pair once. After that, card payments and refunds go to the terminal with the amo
 
 - **✗ Not paired**: the code changes each time. Check it and try again.
 - The pairing code is only used to pair: Ordery doesn't keep it.
-- **Pair again** pairs with a new code: for another terminal, or when a payment says the terminal isn't paired with this till.
+- Changing to another terminal, or a payment says the terminal isn't paired with this till? Tap **Unpair**, then **Pair** with a new code.
 - **Unpair** stops sending payments to the terminal. Unpair it on the terminal too, under POS INTEGRATIONS.
-- Renamed the shop? Payments keep working; the terminal shows the old name until you tap **Pair again**.
+- Renamed the shop? Payments keep working; the terminal shows the old name until you **Unpair** and **Pair** again.
 
 ## 4. Take an order
 
@@ -202,5 +202,5 @@ It isn't needed before taking payments; Ordery never checks the terminal before 
 
 - **Backups:** the till copies everything to the backup folder once a day. It keeps this week's copies, and Sunday's from each of the last 10 weeks. Keep that folder off the till, on a USB stick: **Settings › Menu & data › Backups › Change folder**.
 - **Clearing practice data:** at the foot of **Settings › Menu & data**, a manager can clear the demo menu, and the owner the team and themes. Practice orders can be cleared until the till has a licence. When the first licence arrives, Home asks the owner what to clear from the trial, for a week. After that orders stay, as the law wants sales kept for 7 years.
-- **Licence:** Ordery takes orders free for 30 days. To keep going, open **Settings › Account › Licence**, copy the device code and send it to your provider, then paste what they send back and tap **Use this licence**. Nothing to install again: your menu and orders stay. The till needs the internet once every 30 days.
+- **Licence:** Ordery takes orders free for 30 days. To keep going, open **Settings › Account › Licence**, copy the device code and send it to us at hello.ordery@gmail.com, then paste what they send back and tap **Use this licence**. Nothing to install again: your menu and orders stay. The till needs the internet once every 30 days.
 - **Help:** staff, ask your manager first. Managers and owners, contact your provider through https://ordery.co.nz with what you were doing, what the message said, and the device code from **Settings › Account › Licence**.
